@@ -9,17 +9,17 @@ import pandas as pd
 import sys
 import os
 
-project_root = r"D:\Codigos_VSCODE\IME\trajetory_projectiles_simulator"
+#configure your root project in order to have no problems with execution
+project_root = r"D:\Codigos_VSCODE\IME\trajectory_projectiles_simulator"
 sys.path.insert(0, project_root)
-
 print("EXISTS:", os.path.exists(project_root))
 print("CONTENTS:", os.listdir(project_root))
-
 import pyBallistics
 print("IMPORT OK")
 
-
-
+import pyBallistics.constants as constants
+import pyBallistics.drag as drag
+import pyBallistics.points as points
 
 
 class Projectile:
